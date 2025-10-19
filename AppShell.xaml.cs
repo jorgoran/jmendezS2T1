@@ -1,0 +1,10 @@
+﻿namespace jmendezS2T1
+{
+    public partial class AppShell : Shell
+    {
+        public AppShell()
+        {
+            InitializeComponent();
+        }
+    }
+}
